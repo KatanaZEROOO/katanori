@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff8ec">
+<title>Katanori · Суши-конвейер — головоломка для Android</title>
+<meta name="description" content="В уютном кафе три гостя, пять мест на ленте и сотня головоломок. Выбирай, какое блюдо подать следующим. Игра студии Katanori.">
+<meta property="og:title" content="Суши-конвейер · Katanori"><meta property="og:description" content="Что подать первым? Загляни в кафе на 100 уровней."><link rel="preload" as="image" href="./guests.webp">
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol viewBox="0 0 56 54" id="logo">
+ <g transform="rotate(-9 28 26)">
+ <path fill="#402331" d="M4 27Q3 15 14 15H42Q53 15 52 27L50 39Q49 50 28 50Q7 50 6 39Z"/>
+ <ellipse cx="28" cy="23" rx="23" ry="15" fill="#fff6db" stroke="#402331" stroke-width="4"/>
+ <path d="M14 25C6 14 19 8 28 17C36 8 51 15 40 26L28 33Z" fill="#fa5037"/>
+ <circle cx="17" cy="40" r="2" fill="#fff8de"/><circle cx="38" cy="40" r="2" fill="#fff8de"/>
+ <path d="M24 42q3 4 7 0" fill="none" stroke="#fff8de" stroke-width="1.9" stroke-linecap="round"/>
+ </g></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="star" viewBox="0 0 60 74"><path fill="currentColor" d="M30 0Q33 33 60 37Q33 41 30 74Q27 41 0 37Q27 33 30 0"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 8 7q1 1 2 0l8-7"/></g></symbol>
+</svg>
+<header class="wrap">
+<a class="brand" href="./index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Katanori</a>
+<nav aria-label="Разделы сайта"><a href="#game">Об игре</a><a href="#screens">Скриншоты</a><a href="#faq">Вопросы</a><a href="./privacy.html">Политика</a></nav>
+<a class="help" href="#support"><svg aria-hidden="true"><use href="#mail"/></svg>Поддержка</a></header>
+<main id="main"><section id="game" class="hero wrap">
+ <div class="intro">
+  <div class="tag"><i></i>Головоломка для Android</div>
+  <h1>Суши-<br><span>конвейер</span></h1>
+  <p>На ленте осталось одно место. Зайка ждёт икру, а коале нужны сразу два блюда. Что подашь первым?</p>
+  <div class="cta"><a class="button" href="#screens">Смотреть игру <svg aria-hidden="true"><use href="#arrow"/></svg></a><span class="soon">Скоро в RuStore</span></div>
+ </div>
+ <div class="stage" role="img" aria-label="Кот с роллом, панда с двумя сердечками и зайка с данго">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div>
+  <span class="petal a"></span><span class="petal b"></span><span class="petal c"></span>
+  <div class="troupe"><div class="actor panda"></div><div class="actor bunny"></div><div class="actor cat"></div></div>
+  <div class="ledge"></div>
+  <svg class="shine s1"><use href="#star"/></svg><svg class="shine s2"><use href="#star"/></svg><svg class="shine s3"><use href="#star"/></svg>
+ </div>
+</section>
+<div class="facts"><ul class="wrap">
+ <li><strong>100</strong> уровней</li><li><strong>15</strong> гостей</li><li><strong>5</strong> кафе</li><li><strong>1</strong> заказ дня</li>
+</ul></div>
+<section class="wrap gallery" id="screens">
+ <div class="row"><div><p class="kicker">Кадры из игры</p><h2>Что у нас в меню?</h2></div>
+ <div class="arrows"><button type="button" id="back" aria-label="Предыдущий кадр"><svg><use href="#arrow"/></svg></button><button type="button" id="forward" aria-label="Следующий кадр"><svg><use href="#arrow"/></svg></button></div></div>
+ <div class="strip" tabindex="0" aria-label="Шесть кадров. Нажмите, чтобы увеличить">
+ <a class="frame" href="scene-1.webp" aria-label="Увеличить кадр «Последнее место на ленте»"><img src="scene-1.webp" loading="lazy" width="1080" height="1920" alt="Последнее место на ленте"><span>Последнее место на ленте</span></a>
+ <a class="frame" href="scene-2.webp" aria-label="Увеличить кадр «Двойной заказ»"><img src="scene-2.webp" loading="lazy" width="1080" height="1920" alt="Двойной заказ"><span>Двойной заказ</span></a>
+ <a class="frame" href="scene-3.webp" aria-label="Увеличить кадр «Цепочка подач»"><img src="scene-3.webp" loading="lazy" width="1080" height="1920" alt="Цепочка подач"><span>Цепочка подач</span></a>
+ <a class="frame" href="scene-4.webp" aria-label="Увеличить кадр «Лёд на дорожке»"><img src="scene-4.webp" loading="lazy" width="1080" height="1920" alt="Лёд на дорожке"><span>Лёд на дорожке</span></a>
+ <a class="frame" href="scene-5.webp" aria-label="Увеличить кадр «Наряды для гостей»"><img src="scene-5.webp" loading="lazy" width="1080" height="1920" alt="Наряды для гостей"><span>Наряды для гостей</span></a>
+ <a class="frame" href="scene-6.webp" aria-label="Увеличить кадр «Банкет в Токио»"><img src="scene-6.webp" loading="lazy" width="1080" height="1920" alt="Банкет в Токио"><span>Банкет в Токио</span></a>
+ </div>
+</section>
+<section class="wrap more" id="faq">
+ <div class="questions"><p class="kicker">Как играть</p><h2>За столиком</h2>
+ <details open><summary>Как освободить сразу два места?</summary><p>Ищи знак «+» в заказе. Когда оба блюда окажутся на ленте, гость заберёт их вместе. На первом кадре данго уже на ленте. Осталось подать коале омлет.</p></details>
+ <details><summary>Что будет, если лента заполнится?</summary><p>Если гость может забрать заказ, дождись подачи. Если никто не может взять блюдо и ходов больше нет, уровень можно бесплатно начать заново.</p></details>
+ <details><summary>Можно пройти игру без бонусов?</summary><p>Да, так можно пройти все 100 уровней. Между уровнями иногда появляется реклама. Видео за бонусы включаешь по желанию.</p></details>
+ <details><summary>Где скачать игру?</summary><p>Мы готовим версию для Android. Когда игра выйдет в RuStore, здесь появится ссылка на неё.</p></details>
+ </div>
+ <aside id="support"><div class="actor fox" aria-hidden="true"></div><h2>Напиши нам</h2><p>Если что-то пошло не так, расскажи, на каком уровне это случилось. Модель телефона и снимок экрана помогут разобраться.</p><a href="mailto:katanori.studio@yandex.ru">katanori.studio@yandex.ru</a><button class="copy" type="button">Скопировать адрес</button><span class="status" role="status"></span></aside>
+</section>
+<dialog aria-label="Просмотр скриншотов"><button aria-label="Закрыть" id="close" autofocus>×</button><img id="zoom" alt=""><div><button aria-label="Предыдущий" id="prev"><svg><use href="#arrow"/></svg></button><span id="position" aria-live="polite"></span><button aria-label="Следующий" id="next"><svg><use href="#arrow"/></svg></button></div></dialog></main>
+<footer class="wrap"><a class="brand" href="./index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Katanori</a><a href="./privacy.html">Политика конфиденциальности</a><a href="mailto:katanori.studio@yandex.ru">katanori.studio@yandex.ru</a></footer>
+</body></html>
